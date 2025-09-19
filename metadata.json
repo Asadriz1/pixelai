@@ -1,0 +1,5 @@
+{
+  "name": "PixelSpark",
+  "description": "The AI-powered canvas for your creative code. Generate, edit, and preview p5.js sketches in real-time.",
+  "requestFramePermissions": []
+}

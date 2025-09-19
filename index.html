@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>PixelSpark</title>
+    <meta charset="utf-8" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.3/p5.min.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/genai": "https://esm.sh/@google/genai",
+          "@google/genai/": "https://esm.sh/@google/genai/",
+          "lit": "https://esm.sh/lit",
+          "lit/": "https://esm.sh/lit/",
+          "marked": "https://esm.sh/marked",
+          "marked/": "https://esm.sh/marked/",
+          "highlight.js": "https://esm.sh/highlight.js@^11.11.1",
+          "marked-highlight": "https://esm.sh/marked-highlight@^2.2.1"
+        }
+      }
+      </script>
+      <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Google+Sans+Text">
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="preloader">
+      <div class="spinner"></div>
+    </div>
+
+    <div id="landing-page" class="hidden">
+      <header class="landing-header">
+        <div class="landing-container">
+          <div class="logo">PixelSpark</div>
+          <nav>
+            <a href="#about" class="nav-link">About</a>
+            <button class="launch-button">Launch Playground</button>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section id="hero">
+          <div class="landing-container">
+            <h1>Bring Your Creative Code to Life with AI</h1>
+            <p class="subtitle">
+              Generate stunning p5.js animations, games, and interactive art
+              from simple text prompts. Your imagination is the only limit.
+            </p>
+            <button class="launch-button hero-button">
+              Start Creating Now
+            </button>
+          </div>
+        </section>
+
+        <section id="features">
+          <div class="landing-container">
+            <h2>Why You'll Love PixelSpark</h2>
+            <div class="features-grid">
+              <div class="feature-card">
+                <h3>AI-Powered Generation</h3>
+                <p>
+                  Describe your idea, and our AI will write the p5.js code for
+                  you in seconds.
+                </p>
+              </div>
+              <div class="feature-card">
+                <h3>Live Previews</h3>
+                <p>
+                  See your code come to life instantly in a live preview canvas.
+                  No more refresh cycles.
+                </p>
+              </div>
+              <div class="feature-card">
+                <h3>Iterate and Edit</h3>
+                <p>
+                  Tweak the generated code or write your own. The playground is
+                  your canvas to experiment.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about">
+          <div class="landing-container">
+            <h2>About PixelSpark</h2>
+            <p class="about-text">
+              PixelSpark was born from a passion for creative coding and a fascination with the power of artificial intelligence. We believe that everyone has a creative spark, but sometimes the technical barriers of coding can get in the way. Our mission is to bridge that gap. By integrating a powerful AI assistant directly into a p5.js environment, we've created a playground where ideas can flow freely from your mind to the screen, empowering both beginners and seasoned developers to build beautiful, interactive experiences with unprecedented speed and ease.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="landing-footer">
+        <div class="landing-container">
+          <p>&copy; 2024 PixelSpark. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <div id="root" class="hidden">
+      <header class="playground-header">
+        <div class="logo">PixelSpark</div>
+        <nav>
+          <a href="/" class="nav-link">Home</a>
+        </nav>
+      </header>
+      <gdm-playground></gdm-playground>
+    </div>
+    <script type="module" src="/index.js"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
